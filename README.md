@@ -25,7 +25,7 @@
 
 不限工具、不限结构。只要真实公开了自己的思考与上下文系统（非空壳），就可以去 [0 号节点仓库的 Issues](https://github.com/ZhiX-Wang/open-brain/issues) 登记，按先后领取永久编号。
 
-我是第 ____ 号节点。
+我是 **Node #002**。公开仓库：[homola10037-max/open-brain](https://github.com/homola10037-max/open-brain)
 
 ---
 
